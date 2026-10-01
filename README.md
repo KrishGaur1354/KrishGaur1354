@@ -49,7 +49,7 @@ krish@dev:~$ neofetch
 -------------------
        OS: Unix/Linux
     Shell: /bin/bash
-Location: New Delhi, India
+Location: Taipei, Taiwan
   Status: GSoC '25 Mentor @ Drupal Association, GSoC'24 Contributor @ Drupal Association
    Focus: Software Development, Systems Programming & Machine Learning
     
