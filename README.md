@@ -16,3 +16,35 @@
 <p align="center">
   <img src="assets/night-shift.webp" width="100%" alt="ASCII animation: an ivory sports coupe drifts through moonlit mountain bends, headlights sweeping the asphalt as smoke pours off the rear wheels">
 </p>
+
+<div align="left">
+
+```console
+krish@dev:~$ neofetch
+-------------------
+       OS: Unix/Linux
+    Shell: /bin/bash
+Location: Taipei, Taiwan
+  Status: GSoC '25 Mentor @ Drupal Association, GSoC'24 Contributor @ Drupal Association
+   Focus: Software Development, Systems Programming & Machine Learning
+    
+krish@dev:~$ ls tech/
+[C++] [OCaml] [Go] [Python] [JavaScript] [PHP] 
+[Docker] [Git] [K8s] [RapidAPI] [React] [Node.js] [VectorDB]
+[PostgreSQL] [Django] [Jenkins] [gRPC] [TensorFlow] [OpenCV] 
+```
+
+</div>
+
+
+</div>
+
+<div align="center">
+<!--
+## Github Stats
+</div>
+<table align="center">
+ <tr>
+ <td><img src="https://github-readme-stats.vercel.app/api?username=krishgaur1354&show_icons=true&theme=react" alt="cont" /></td>
+   <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishgaur1354&layout=compact&theme=react" alt="streak" />
+</table>
